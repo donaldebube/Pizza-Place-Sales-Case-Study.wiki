@@ -102,30 +102,35 @@ These are some of the many conclusions I could draw from the data.
 ```SQL
 SELECT DISTINCT pizza_id
 FROM OrderDetails
+GO
 ```
 
 **Number of Pizza types sold**
 ```SQL
 SELECT COUNT(DISTINCT pizza_id) AS [Total Number]
 FROM OrderDetails
+GO
 ```
 
 **Total number of Orders made**
 ```SQL
 SELECT COUNT(order_id) AS [Total Orders]
 FROM Orders
+GO
 ```
 
 **Total number of Pizza Sold from Jan 1, 2015 to 31 Dec, 2015**
 ```SQL
 SELECT COUNT([date]) AS [Total Number of Pizza Sold]
 FROM Orders
+GO
 ```
 
 **Total Number of Pizza Sold in 2015**
 ```SQL
 SELECT DISTINCT SUM(quantity) AS [Total Pizza Sold]
 FROM OrderDetails
+GO
 ```
 
 **Total revenue throughout the year**
@@ -145,6 +150,7 @@ SELECT DISTINCT
 FROM OrderDetails
 GROUP BY pizza_id
 ORDER BY total_quantity DESC
+GO
 ```
 
 **Date with the highest number of pizzas delivered**
@@ -158,6 +164,7 @@ INNER JOIN Orders O
     ON OD.order_id = O.order_id
 GROUP BY CAST([date] AS DATE), DATENAME([WEEKDAY],[date])
 ORDER BY [quantity] DESC
+GO
 ```
 
 **Most preferred days for customers to order throughout the year based on the quantity of orders each weekday**
@@ -189,6 +196,7 @@ FROM OrderDetails OD
 FULL OUTER JOIN Pizzas P
     ON OD.pizza_id = P.pizza_id
 WHERE OD.pizza_id IS NULL 
+GO
 ```
 
 **List of pizzas that customers order**
@@ -199,6 +207,7 @@ FROM OrderDetails OD
 FULL OUTER JOIN Pizzas P
     ON OD.pizza_id = P.pizza_id
 WHERE OD.pizza_id IS NOT NULL 
+GO
 ```
 
 **Top most expensive Pizza Types**
@@ -216,6 +225,7 @@ INNER JOIN OrderDetails OD
     ON P.pizza_id = OD.pizza_id
 GROUP BY P.pizza_type_id, P.price,P.[size], PT.name, PT.category
 ORDER BY total_quantity DESC
+GO
 ```
 
 **Total pizza quantity by the 5 different sizes**
@@ -231,7 +241,8 @@ FROM orders
     INNER JOIN pizzatypes
         ON PizzaTypes.pizza_type_id = Pizzas.pizza_type_id
 GROUP BY Pizzas.size
-ORDER BY quantity DESC;
+ORDER BY quantity DESC
+GO
 ```
 
 **Total pizza price by the 5 different sizes**
@@ -247,7 +258,8 @@ FROM orders
     INNER JOIN pizzatypes
         ON PizzaTypes.pizza_type_id = Pizzas.pizza_type_id
 GROUP BY Pizzas.size
-ORDER BY price DESC;
+ORDER BY price DESC
+GO
 ```
 
 **% quantity for the year, for each category of pizza**
