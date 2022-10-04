@@ -31,11 +31,13 @@ We asked the following questions here:
 **Key Objectives:**
 
 **1. Consider Key Stakeholders:**
+
      C.E.O of Plato’s Pizza Place – Jeff Plato
      Branch Manager – Russo Alfredo
      Plato’s Pizza Staff
 
 **2. The Business Task:**
+
      Conduct a study using a comprehensive dataset obtained directly from the pizzeria to 
      discover the pizzas with the greatest sales rate as well as the areas in which the 
      pizzeria has to improve to enhance sales in the following year.
@@ -49,21 +51,27 @@ Maven Analytics Community provided the dataset utilized to generate insights for
 **Guiding Questions:**
 
 **Where is the dataset located?**
+
 The dataset is located on the Maven Analytics Platform
 
 **How is the dataset arranged and organized?**
+
 The dataset used in this analysis upon the initial raw form comes in a csv format with over 7,100 rows of uncleaned data.
 
 **Are there issues with bias or credibility in this data? Does your data ROCCC?**
+
 No, there is no issue with bias or credibility of this data. It was gotten directly from the source.
 
 **How are you addressing licensing, privacy, security, and accessibility?**
+
 For licensing, the dataset was posted and made public directly on the Maven community, which therefore means that it is open to the public to use for analysis.
 
 **How did you verify the data’s integrity?**
+
 For this dataset, I ensured to check the dataset for accuracy, completeness, consistency, and trustworthiness of the data throughout its lifecycle and by doing this, it shows that the dataset has consistent columns, and each column has the essential type of data required.
 
 **Are there any problems with the data?**
+
 Personally, I would have preferred that the dataset had more insightful data that could be used to aid the analysis. 
 
 
@@ -74,9 +82,11 @@ This phase will prepare the dataset for analysis by ensuring that it has been pr
 **Guiding Questions:**
 
 **What tools are you choosing to use for the analysis and why?**
+
 Microsoft Power BI and Microsoft SQL Server Management Studio and VSCode
 
 **Have you ensured your data’s integrity?**
+
 Yes, I have ensured my data’s integrity.
 
 **Cleaning Activities:**
