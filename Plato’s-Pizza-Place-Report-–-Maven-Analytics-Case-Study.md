@@ -317,3 +317,5 @@ GROUP BY DATENAME(MONTH,Orders.[date])
 ORDER BY [Month] 
 GO
 ```
+
+## Share Phase (Complete Report):
