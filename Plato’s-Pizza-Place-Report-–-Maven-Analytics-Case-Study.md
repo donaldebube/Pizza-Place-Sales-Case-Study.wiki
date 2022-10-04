@@ -152,7 +152,7 @@ INNER JOIN OrderDetails OD
 GO
 ```
 
-** Most ordered Pizzas**
+**Most ordered Pizzas**
 ```SQL
 SELECT DISTINCT 
     pizza_id, 
