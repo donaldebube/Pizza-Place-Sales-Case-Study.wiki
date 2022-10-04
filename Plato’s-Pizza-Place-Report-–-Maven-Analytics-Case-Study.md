@@ -362,10 +362,10 @@ The data shows the following based on my examination for the Plato’s Pizza Pla
 
 ### Recommendations:
 
-Increase the number of employees during high order periods (Friday, Saturday and Thursday) and decrease them during low-order periods(Sunday, Monday and Tuesday) to improve efficiency and cut costs.
+* Increase the number of employees during high order periods (Friday, Saturday and Thursday) and decrease them during low-order periods(Sunday, Monday and Tuesday) to improve efficiency and cut costs.
 
-Add special combo deals with XXL Pizzas (for example, a complimentary drink) to entice clients to place further orders.
+* Add special combo deals with XXL Pizzas (for example, a complimentary drink) to entice clients to place further orders.
 
-Remove the least used ingredients and the lowest selling pizza from the menu.
+* Remove the least used ingredients and the lowest selling pizza from the menu.
 
-Increase the number of employees during high peak months  and decrease them during low peak months  to improve efficiency and cut costs.
+* Increase the number of employees during high peak months  and decrease them during low peak months  to improve efficiency and cut costs.
