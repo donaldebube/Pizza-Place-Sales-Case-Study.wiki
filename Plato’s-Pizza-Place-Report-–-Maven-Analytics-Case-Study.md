@@ -321,6 +321,8 @@ GO
 ## Share Phase (Complete Report):
 ![Plato's Pizza Place  Report](https://github.com/donaldebube/Pizza-Place-Sales-Case-Study/blob/main/Pizza%20Place%20Case%20Study.png)
 
+**Link to Report:** [Plato's Pizza Place Report](https://app.powerbi.com/view?r=eyJrIjoiNDNhOGE2ZmYtMmMzZi00YjUyLWFkMDYtZGY2M2M0ZmZmYWY0IiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9&embedImagePlaceholder=true&pageName=ReportSectionfd2a6ba8abe0100a57d0)
+
 
 ## Act Phase
 
