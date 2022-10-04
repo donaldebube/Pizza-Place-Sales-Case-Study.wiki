@@ -319,3 +319,4 @@ GO
 ```
 
 ## Share Phase (Complete Report):
+[Plato's Pizza Place Report](https://github.com/donaldebube/Pizza-Place-Sales-Case-Study/blob/main/Pizza%20Place%20Case%20Study.png)
