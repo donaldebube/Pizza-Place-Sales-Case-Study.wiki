@@ -28,7 +28,7 @@ We asked the following questions here:
 * Out of the 5 pizza sizes, what is the total revenue for each?
 * What was the revenue for each month of the year, 2015?
 
-**Key Objectives:**
+### Key Objectives:
 
 **1. Consider Key Stakeholders:**
 
@@ -48,7 +48,7 @@ We asked the following questions here:
 
 Maven Analytics Community provided the dataset utilized to generate insights for this project. During this step, the appropriate dataset will be investigated, sourced, and delivered for analysis.
 
-**Guiding Questions:**
+### Guiding Questions:
 
 **Where is the dataset located?**
 
@@ -79,7 +79,7 @@ Personally, I would have preferred that the dataset had more insightful data tha
 
 This phase will prepare the dataset for analysis by ensuring that it has been properly built, filtered, sorted, and cleaned.
 
-**Guiding Questions:**
+### Guiding Questions:
 
 **What tools are you choosing to use for the analysis and why?**
 
@@ -106,7 +106,7 @@ I was able to uncover relevant data to support my analysis in the dataset.
 These are some of the many conclusions I could draw from the data.
 
 
-**Analysis Insights:**
+### Analysis Insights:
 
 **Types of pizza Sold in 2015**
 ```SQL
