@@ -98,37 +98,37 @@ These are some of the many conclusions I could draw from the data.
 
 **Analysis Insights:**
 
-*** Types of pizza Sold in 2015**
+**Types of pizza Sold in 2015**
 ```SQL
 SELECT DISTINCT pizza_id
 FROM OrderDetails
 ```
 
-*** Number of Pizza types sold**
+**Number of Pizza types sold**
 ```SQL
 SELECT COUNT(DISTINCT pizza_id) AS [Total Number]
 FROM OrderDetails
 ```
 
-*** Total number of Orders made**
+**Total number of Orders made**
 ```SQL
 SELECT COUNT(order_id) AS [Total Orders]
 FROM Orders
 ```
 
-*** Total number of Pizza Sold from Jan 1, 2015 to 31 Dec, 2015**
+**Total number of Pizza Sold from Jan 1, 2015 to 31 Dec, 2015**
 ```SQL
 SELECT COUNT([date]) AS [Total Number of Pizza Sold]
 FROM Orders
 ```
 
-*** Total Number of Pizza Sold in 2015**
+**Total Number of Pizza Sold in 2015**
 ```SQL
 SELECT DISTINCT SUM(quantity) AS [Total Pizza Sold]
 FROM OrderDetails
 ```
 
-*** Total revenue throughout the year**
+**Total revenue throughout the year**
 ```SQL
 SELECT ROUND(SUM(price), 0) AS [Total Price]
 FROM Pizzas P
@@ -137,7 +137,7 @@ INNER JOIN OrderDetails OD
 GO
 ```
 
-*** Most ordered Pizzas**
+** Most ordered Pizzas**
 ```SQL
 SELECT DISTINCT 
     pizza_id, 
@@ -147,7 +147,7 @@ GROUP BY pizza_id
 ORDER BY total_quantity DESC
 ```
 
-*** Date with the highest number of pizzas delivered**
+**Date with the highest number of pizzas delivered**
 ```SQL
 SELECT DISTINCT TOP 20  
     COUNT(quantity) AS quantity, 
@@ -160,7 +160,7 @@ GROUP BY CAST([date] AS DATE), DATENAME([WEEKDAY],[date])
 ORDER BY [quantity] DESC
 ```
 
-*** Most preferred days for customers to order throughout the year based on the quantity of orders each weekday**
+**Most preferred days for customers to order throughout the year based on the quantity of orders each weekday**
 ```SQL
 SELECT DISTINCT  
     SUM(quantity) AS [Quantity for Sunday], 
@@ -181,7 +181,7 @@ ORDER BY [Quantity for Sunday] DESC
 GO
 ```
 
-*** List of pizzas that customers do not order**
+**List of pizzas that customers do not order**
 ```SQL
 SELECT DISTINCT  
     P.pizza_id AS [Not Ordered By Customers]
@@ -191,7 +191,7 @@ FULL OUTER JOIN Pizzas P
 WHERE OD.pizza_id IS NULL 
 ```
 
-*** List of pizzas that customers order**
+**List of pizzas that customers order**
 ```SQL
 SELECT DISTINCT  
     P.pizza_id AS [Ordered By Customers]
@@ -201,7 +201,7 @@ FULL OUTER JOIN Pizzas P
 WHERE OD.pizza_id IS NOT NULL 
 ```
 
-*** Top most expensive Pizza Types**
+**Top most expensive Pizza Types**
 ```SQL
 SELECT 
     P.pizza_type_id, 
@@ -218,7 +218,7 @@ GROUP BY P.pizza_type_id, P.price,P.[size], PT.name, PT.category
 ORDER BY total_quantity DESC
 ```
 
-*** Total pizza quantity by the 5 different sizes**
+**Total pizza quantity by the 5 different sizes**
 ```SQL
 SELECT DISTINCT
     pizzas.size, 
@@ -234,7 +234,7 @@ GROUP BY Pizzas.size
 ORDER BY quantity DESC;
 ```
 
-*** Total pizza price by the 5 different sizes**
+**Total pizza price by the 5 different sizes**
 ```SQL
 SELECT DISTINCT
     pizzas.size, 
@@ -250,7 +250,7 @@ GROUP BY Pizzas.size
 ORDER BY price DESC;
 ```
 
-*** % quantity for the year, for each category of pizza**
+**% quantity for the year, for each category of pizza**
 ```SQL
 SELECT
     ROUND (SUM
@@ -279,8 +279,8 @@ FROM orders
 GO
 ```
 
-*** Revenue for each month by price**
-``SQL
+**Revenue for each month by price**
+```SQL
 SELECT 
     DATENAME(MONTH,Orders.[date]) AS Month, 
     --MONTH(orders.date) AS Month,
