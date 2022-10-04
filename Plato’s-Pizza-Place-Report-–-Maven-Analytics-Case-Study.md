@@ -28,7 +28,7 @@ We asked the following questions here:
 * Out of the 5 pizza sizes, what is the total revenue for each?
 * What was the revenue for each month of the year, 2015?
 
-### Key Objectives:
+**Key Objectives:**
 
 **1. Consider Key Stakeholders:**
      C.E.O of Plato’s Pizza Place – Jeff Plato
