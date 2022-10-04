@@ -320,3 +320,28 @@ GO
 
 ## Share Phase (Complete Report):
 ![Plato's Pizza Place  Report](https://github.com/donaldebube/Pizza-Place-Sales-Case-Study/blob/main/Pizza%20Place%20Case%20Study.png)
+
+
+## Act Phase
+
+**Findings of the Analysis**
+
+The data shows the following based on my examination for the Plato’s Pizza Place dataset from January 2015 up until December 2015:
+
+* At 2,332.25, The Thai Chicken Pizza had the highest Total Price and was 40.53% higher than The Sicilian Pizza, which had the lowest Total Price at 0,123.75.
+* The Thai Chicken Pizza accounted for 11.89% of Total Price.
+* Total Price and Total Quantity diverged the most when the Name was The Thai Chicken Pizza, when Total Price were 39,961.25 higher than Total Quantity.
+* At 8,242, Friday had the highest Quantity sold in a week and was 36.57% higher than Sunday, which had the lowest Quantity sold in a week at 6,035.
+* Friday accounted for 16.63% of Quantity sold in a week.
+* Classic had the highest quantity sold at 14,888, followed by Supreme, Veggie, and Chicken.
+* Classic accounted for 30.03% of quantity sold.
+* At 71,027, July had the highest price and was 13.52% higher than October, which had the lowest price at 62,566.
+* July accounted for 8.86% of Price.
+* Price and Quantity diverged the most when the Month was July, when Price was 66,635 higher than Quantity.
+* L-Large accounted for 38.24% of Quantity.
+* Pizza Size (L-Large) accounted for 45.75% of Total Revenue that was made in 2015.
+* At 1,914, big_meat_s had the highest Quantity ordered by customers.
+* big_meat_s accounted for 15.53% of Quantity.
+* the_greek_xxl at 28, had the lowest Quantity ordered by customers.
+* Based on the most ordered pizza size chart, XXL pizza size has the lowest order rate, which explains why "the_greek_xxl"
+
